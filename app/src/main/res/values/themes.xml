@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Tema" parent="android:Theme.Material.Light.NoActionBar" />
+    <color name="fundo_icone">#0B7A4B</color>
+</resources>

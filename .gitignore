@@ -1,0 +1,15 @@
+# não publicar
+keystore/
+*.keystore
+*.jks
+local.properties
+simulador/
+ferramentas/
+APKs/*.apk
+
+# gerados
+.gradle/
+.kotlin/
+build/
+*.iml
+.idea/
