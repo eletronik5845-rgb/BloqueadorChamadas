@@ -25,7 +25,7 @@ Por isso o aviso só sai quando o contato manda uma mensagem (ou já tinha uma n
 ## Requisitos
 
 - Android 10 ou mais novo.
-- Verificado no emulador (Android 15). Instalado no Galaxy S26 Ultra e no Vivo X300 FE (Android 17); teste com chamada real ainda pendente.
+- Testado com chamadas reais no Android 17 (Galaxy S26 Ultra e Vivo X300 FE) e no emulador (Android 15).
 
 ## Instalar
 
